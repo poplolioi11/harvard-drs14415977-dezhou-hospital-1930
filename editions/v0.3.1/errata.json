@@ -1,0 +1,32 @@
+{
+  "base_version": "0.3.0",
+  "version": "0.3.1",
+  "base_version_doi": "10.5281/zenodo.24360994",
+  "concept_doi": "10.5281/zenodo.24359644",
+  "base_archive_sha256": "6b4452431c93ab1f2aaad8f4296edbc12c6375a11f1dc5cac4177d70ba7dfee8",
+  "editor": "Chu, Chen-Yu",
+  "scope": "This edition records targeted AI review of the cited images with earlier readings visible. The original review logs are historical. No human verification or accuracy assessment is claimed.",
+  "position_convention": "Zero-based Unicode code points in the indicated unit of the preceding edition. End excluded. Image regions give the approximate context in pixels from the upper left as [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 3,
+      "unit": "3-L03",
+      "start": 22,
+      "end": 23,
+      "before": "會",
+      "after": "當",
+      "decision": "採用",
+      "reason": "「看望病人」後一字上部見尚、下部似田，與同頁 3-R02「又當如何」相參，暫作「當」。保留前一字「人」及舊讀紀錄。",
+      "source_image_sha256": "15f01aaba126197fd6e5fead904c46c9e4e706ac4abdbb1c431915c8d280c929",
+      "source_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Harvard_drs_14415977_%E5%B1%B1%E6%9D%B1%E5%BE%B7%E7%B8%A3%E8%A1%9B%E6%B0%8F%E5%8D%9A%E6%BF%9F%E9%86%AB%E9%99%A2%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf/page3-1920px-Harvard_drs_14415977_%E5%B1%B1%E6%9D%B1%E5%BE%B7%E7%B8%A3%E8%A1%9B%E6%B0%8F%E5%8D%9A%E6%BF%9F%E9%86%AB%E9%99%A2%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf.jpg",
+      "bbox_xyxy": [
+        613,
+        173,
+        743,
+        1432
+      ],
+      "base_frame_sha256": "15f01aaba126197fd6e5fead904c46c9e4e706ac4abdbb1c431915c8d280c929"
+    }
+  ]
+}
